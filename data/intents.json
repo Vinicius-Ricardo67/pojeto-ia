@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "saudacao",
+      "patterns": ["oi", "olá", "e aí", "bom dia", "boa tarde"],
+      "responses": ["Oi! Como você está?", "Olá! Tudo bem?", "E aí, beleza?"]
+    },
+    {
+      "tag": "despedida",
+      "patterns": ["tchau", "até mais", "falou", "adeus"],
+      "responses": ["Até mais!", "Falou, até a próxima!", "Tchau!"]
+    },
+    {
+      "tag": "agradecimento",
+      "patterns": ["valeu", "obrigado", "agradeço"],
+      "responses": ["De nada!", "Tamo junto!", "Sempre que precisar!"]
+    }
+  ]
+}
